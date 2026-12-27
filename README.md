@@ -7,7 +7,6 @@ aucun identifiant, aucune donnée** (la clé et l'adresse du Peculium se règlen
 | Script | Rôle |
 |---|---|
 | [`peculium-boursobank.user.js`](peculium-boursobank.user.js) | Bouton « Envoyer à Peculium » sur l'accueil BoursoBank : soldes des comptes, opérations des livrets, intérêts en cours. |
-| [`peculium-placement-direct.user.js`](peculium-placement-direct.user.js) | Relais du contrat Euro+ affiché sur Placement-direct. |
 
 ## Installation
 
